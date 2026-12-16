@@ -541,3 +541,14 @@
 
 /* Titre du héros : jamais coupé au milieu du mot, même quand la police de repli est plus large */
 .p-heros h1 { white-space: nowrap; font-size: clamp(4rem, 8.2vw, 8rem); }
+
+/* Liens vers les dépôts GitHub */
+.p-liens { margin: 1.4rem 0 0; }
+.p-github {
+  display: inline-flex; align-items: center; gap: .55rem; padding: .6rem 1.05rem; border-radius: 999px;
+  border: 1px solid var(--bord); background: var(--fond-2); color: var(--titre); text-decoration: none;
+  font: 600 .95rem/1 var(--signal); transition: border-color .2s, background .2s;
+}
+.p-github svg { width: 1.15rem; height: 1.15rem; }
+.p-github:hover, .p-github:focus-visible { border-color: var(--c); background: color-mix(in srgb, var(--c) 12%, var(--fond-2)); }
+.p-note a { color: var(--c); }
